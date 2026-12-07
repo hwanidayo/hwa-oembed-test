@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "type": "rich",
+  "title": "HWA oEmbed Test",
+  "provider_name": "HWA Studio",
+  "width": 1000,
+  "height": 300,
+  "html": "<iframe src=\"https://hwanidayo.github.io/hwa-oembed-test/\" width=\"1000\" height=\"300\" frameborder=\"0\"></iframe>"
+}
